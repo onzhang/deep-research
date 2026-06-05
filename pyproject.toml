@@ -1,12 +1,15 @@
 [project]
 name = "deep-research-agent-v2"
-version = "0.1.0"
-description = "从零开始构建的生产级 Deep Research Agent，采用 OpenAI Agents SDK + LlamaIndex。"
+version = "0.2.0"
+description = "从零开始构建的生产级 Deep Research Agent，采用 LangGraph + OpenAI + LlamaIndex。"
 requires-python = ">=3.10"
 dependencies = [
     "httpx>=0.27.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
     "llama-index>=0.12.0",
-    "openai-agents>=0.3.0",
+    "openai>=1.0.0",
     "pydantic>=2.7.0",
     "python-dotenv>=1.0.1",
 ]
